@@ -1,5 +1,9 @@
 # Nintendo Switch 2 news (homebrew & piracy)
 
+## 2026-11-29
+
+- [Does Mig Flash work on Switch 2 firmware 22.1.5?](https://gbatemp.net/threads/does-mig-flash-work-on-switch-2-firmware-22-1-5.683177/) — _Nintendo Switch 2_
+
 ## 2026-11-24
 
 - [switch2.cfw.guide](https://gbatemp.net/threads/switch2-cfw-guide.686861/) — _Nintendo Switch 2_
