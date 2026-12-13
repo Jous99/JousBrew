@@ -1,5 +1,9 @@
 # Nintendo Switch 2 news (homebrew & piracy)
 
+## 2026-12-13
+
+- [A new contender for hacking the switch 2! BedROP!](https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/) — _Nintendo Switch 2_
+
 ## 2026-11-29
 
 - [Does Mig Flash work on Switch 2 firmware 22.1.5?](https://gbatemp.net/threads/does-mig-flash-work-on-switch-2-firmware-22-1-5.683177/) — _Nintendo Switch 2_
