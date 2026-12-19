@@ -1,5 +1,9 @@
 # Nintendo Switch 2 news (homebrew & piracy)
 
+## 2026-12-19
+
+- [How to deal with Virtual Game Card Transfers from Old (hackable) Switch 2 to new (online & updated) switch 2](https://gbatemp.net/threads/how-to-deal-with-virtual-game-card-transfers-from-old-hackable-switch-2-to-new-online-updated-switch-2.687603/) — _Nintendo Switch 2_
+
 ## 2026-12-13
 
 - [A new contender for hacking the switch 2! BedROP!](https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/) — _Nintendo Switch 2_
